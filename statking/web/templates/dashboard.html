@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { font-size: 1.8rem; }
+        header .user { font-size: 1rem; opacity: 0.9; }
+        nav {
+            background: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #3498db;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: #ecf0f1;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .stat-card h3 {
+            color: #7f8c8d;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+        .stat-card .value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .sections {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #34495e;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            text-align: left;
+            padding: 10px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        .badge.free { background: #bdc3c7; color: #2c3e50; }
+        .badge.standard { background: #3498db; color: white; }
+        .badge.premium { background: #9b59b6; color: white; }
+        .badge.gold { background: #f1c40f; color: #2c3e50; } /* на случай, если останется */
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: #2980b9; }
+        .btn.small { padding: 4px 8px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Sport Analytics Bot — Админ-панель</h1>
+            <div class="user">👤 {{ username }}</div>
+        </header>
+
+        <nav>
+            <a href="/">Главная</a>
+            <a href="/users">Пользователи</a>
+            <a href="/logs">Логи</a>
+            <a href="/maintenance">Техобслуживание</a>
+        </nav>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Всего пользователей</h3>
+                <div class="value">{{ total_users }}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Активны сегодня</h3>
+                <div class="value">{{ active_today }}</div>
+            </div>
+            <div class="stat-card">
+                <h3>Активны сейчас (5 мин)</h3>
+                <div class="value">{{ active_now }}</div>
+            </div>
+        </div>
+
+        <div class="sections">
+            <div class="section">
+                <h2>📦 Подписки</h2>
+                <table>
+                    <tr>
+                        <th>Тип</th>
+                        <th>Количество</th>
+                        <th>Лимит запросов</th>
+                    </tr>
+                    {% for sub, count in subs_counts.items() %}
+                        {% if sub in ['free', 'standard', 'premium'] %}
+                        <tr>
+                            <td><span class="badge {{ sub }}">{{ sub }}</span></td>
+                            <td>{{ count }}</td>
+                            <td>
+                                {% if sub == 'free' %}5
+                                {% elif sub == 'standard' %}50
+                                {% elif sub == 'premium' %}50 + поиск фаворитов
+                                {% endif %}
+                            </td>
+                        </tr>
+                        {% endif %}
+                    {% endfor %}
+                </table>
+            </div>
+
+            <div class="section">
+                <h2>⚽ Статистика запросов на матч</h2>
+                <table>
+                    <tr><th>Спорт</th><th>Запросов</th></tr>
+                    {% for sport, cnt in top_sports %}
+                    <tr><td>{{ sport or 'не указан' }}</td><td>{{ cnt }}</td></tr>
+                    {% endfor %}
+                </table>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>🔥 Самые активные пользователи</h2>
+            <table>
+                <tr><th>Telegram ID</th><th>Username</th><th>Запросов</th><th>Действия</th></tr>
+                {% for uid, uname, rcnt in top_users %}
+                <tr>
+                    <td>{{ uid }}</td>
+                    <td>@{{ uname or '—' }}</td>
+                    <td>{{ rcnt }}</td>
+                    <td><a href="/user/{{ uid }}" class="btn small">Подробнее</a></td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Финансовая статистика</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { font-size: 1.8rem; }
+        header .user { font-size: 1rem; opacity: 0.9; }
+        nav {
+            background: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #3498db;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav a:hover { background: #ecf0f1; }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        .stat-item {
+            text-align: center;
+        }
+        .stat-label {
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+        .stat-value {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .info-row {
+            display: flex;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #ecf0f1;
+            padding: 5px 0;
+        }
+        .info-label {
+            width: 200px;
+            font-weight: 600;
+            color: #7f8c8d;
+        }
+        .info-value {
+            flex: 1;
+            font-weight: 500;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        th {
+            background: #34495e;
+            color: white;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        .badge.completed { background: #2ecc71; color: white; }
+        .badge.pending { background: #f39c12; color: white; }
+        .badge.failed { background: #e74c3c; color: white; }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+        .btn:hover { background: #2980b9; }
+        .btn-primary { background: #9b59b6; }
+        .btn-primary:hover { background: #8e44ad; }
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #f5c6cb;
+        }
+        .help-text {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+        .withdrawable {
+            color: #27ae60;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💰 Финансовая статистика</h1>
+            <div class="user">👤 {{ username }}</div>
+        </header>
+        <nav>
+            <a href="/">Главная</a>
+            <a href="/users">Пользователи</a>
+            <a href="/logs">Логи</a>
+            <a href="/maintenance">Техобслуживание</a>
+            <a href="/finance">Финансы</a>
+            <a href="/settings">Настройки</a>
+        </nav>
+
+        {% if real_balance and real_balance.error %}
+        <div class="error">
+            <strong>Ошибка получения реального баланса:</strong> {{ real_balance.error }}
+        </div>
+        {% endif %}
+
+        <!-- Блок с реальным балансом от Telegram -->
+        <div class="card">
+            <h2>🤖 Баланс Telegram Stars</h2>
+            {% if real_balance and not real_balance.error %}
+                <div class="info-row">
+                    <span class="info-label">Текущий баланс:</span>
+                    <span class="info-value">{{ real_balance.balance }} ⭐</span>
+                </div>
+                {% if real_balance.withdrawable is defined %}
+                <div class="info-row">
+                    <span class="info-label">Доступно для вывода:</span>
+                    <span class="info-value withdrawable">{{ real_balance.withdrawable }} ⭐</span>
+                </div>
+                {% endif %}
+                <div class="info-row">
+                    <span class="info-label">Минимальная сумма вывода:</span>
+                    <span class="info-value">1000 ⭐</span>
+                </div>
+                <a href="https://fragment.com" target="_blank" class="btn btn-primary">
+                    🔗 Перейти к выводу на Fragment
+                </a>
+                <p class="help-text">
+                    <i class="fas fa-info-circle"></i> Вывод средств осуществляется через официальную платформу Fragment. Вам потребуется подключить TON-кошелек.
+                </p>
+            {% else %}
+                <p>Не удалось загрузить данные баланса.</p>
+            {% endif %}
+        </div>
+
+        <!-- Статистика по БД -->
+        <div class="stats-grid">
+            <div class="card stat-item">
+                <div class="stat-label">Всего заработано звёзд (по БД)</div>
+                <div class="stat-value">{{ total_stars }} ⭐</div>
+            </div>
+            <div class="card stat-item">
+                <div class="stat-label">Всего успешных транзакций</div>
+                <div class="stat-value">{{ total_transactions }}</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>📊 Распределение по типам</h2>
+            <table>
+                <tr><th>Тип</th><th>Количество</th><th>Сумма звёзд</th></tr>
+                {% for sub, count, amount in sub_data %}
+                <tr>
+                    <td>{{ sub }}</td>
+                    <td>{{ count }}</td>
+                    <td>{{ amount }} ⭐</td>
+                </tr>
+                {% else %}
+                <tr><td colspan="3">Нет данных</td></tr>
+                {% endfor %}
+            </table>
+        </div>
+
+        <div class="card">
+            <h2>📋 Последние транзакции</h2>
+            <table>
+                <tr><th>Пользователь</th><th>Сумма</th><th>Тип</th><th>Дата</th><th>Статус</th></tr>
+                {% for tx in transactions %}
+                <tr>
+                    <td>{{ tx.user }}</td>
+                    <td>{{ tx.amount }} ⭐</td>
+                    <td>{{ tx.subscription }}</td>
+                    <td>{{ tx.date }}</td>
+                    <td><span class="badge {{ tx.status }}">{{ tx.status }}</span></td>
+                </tr>
+                {% else %}
+                <tr><td colspan="5">Нет транзакций</td></tr>
+                {% endfor %}
+            </table>
+        </div>
+    </div>
+</body>
+</html>

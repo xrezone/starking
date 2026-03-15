@@ -1,0 +1,484 @@
+2026-03-14 00:16:42 | INFO     | utils.logger:setup_logger:53 - Logging configured successfully.
+2026-03-14 00:16:42 | INFO     | __main__:main:53 - Starting bot...
+2026-03-14 00:16:42 | INFO     | __main__:on_startup:37 - Database tables created (if not exist).
+2026-03-14 00:16:42 | INFO     | utils.cache:initialize:41 - Cache: Redis connected successfully.
+2026-03-14 00:16:42 | INFO     | __main__:on_startup:40 - Cache initialized.
+2026-03-14 00:16:42 | INFO     | aiogram.dispatcher.dispatcher:start_polling:527 - Start polling
+2026-03-14 00:16:44 | INFO     | aiogram.dispatcher.dispatcher:_polling:341 - Run polling for bot @StatKing_bot id=8441640915 - 'StatKing_bot'
+2026-03-14 00:16:44 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523610 is not handled. Duration 0 ms by bot id=8441640915
+2026-03-14 00:17:10 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523611 is not handled. Duration 0 ms by bot id=8441640915
+2026-03-14 00:17:27 | INFO     | aiogram.dispatcher.dispatcher:start_polling:554 - Polling stopped
+2026-03-14 00:17:27 | INFO     | __main__:on_shutdown:47 - Engine and cache disposed.
+2026-03-14 00:17:27 | INFO     | aiogram.dispatcher.dispatcher:_polling:359 - Polling stopped for bot @StatKing_bot id=8441640915 - 'StatKing_bot'
+2026-03-14 00:17:28 | INFO     | __main__:main:82 - Bot stopped.
+2026-03-14 00:17:34 | INFO     | utils.logger:setup_logger:53 - Logging configured successfully.
+2026-03-14 00:17:34 | INFO     | __main__:main:53 - Starting bot...
+2026-03-14 00:17:34 | INFO     | __main__:on_startup:37 - Database tables created (if not exist).
+2026-03-14 00:17:34 | INFO     | utils.cache:initialize:41 - Cache: Redis connected successfully.
+2026-03-14 00:17:34 | INFO     | __main__:on_startup:40 - Cache initialized.
+2026-03-14 00:17:34 | INFO     | aiogram.dispatcher.dispatcher:start_polling:527 - Start polling
+2026-03-14 00:17:36 | INFO     | aiogram.dispatcher.dispatcher:_polling:341 - Run polling for bot @StatKing_bot id=8441640915 - 'StatKing_bot'
+2026-03-14 00:17:44 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523612 is handled. Duration 3436 ms by bot id=8441640915
+2026-03-14 00:17:46 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523613 is handled. Duration 1733 ms by bot id=8441640915
+2026-03-14 00:17:48 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523614 is handled. Duration 1109 ms by bot id=8441640915
+2026-03-14 00:18:02 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523615 is handled. Duration 905 ms by bot id=8441640915
+2026-03-14 00:18:04 | INFO     | handlers.sport:match_confirmed:453 - User 8540519006 confirmed match data: {'user_language': 'ru', 'mode': 'favorite', 'date': '24.03.2026'}
+2026-03-14 00:18:06 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523616 is handled. Duration 1718 ms by bot id=8441640915
+2026-03-14 00:18:06 | INFO     | handlers.search:format_chosen:45 - format_chosen вызван с callback_data: format:html_fav
+2026-03-14 00:18:07 | INFO     | handlers.search:format_chosen:129 - Отправка запроса к DeepSeek, тип: favorite, язык: ru
+2026-03-14 00:18:08 | INFO     | httpx._client:_send_single_request:1773 - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-14 00:20:21 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523617 is handled. Duration 134264 ms by bot id=8441640915
+2026-03-14 00:28:54 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523618 is handled. Duration 2937 ms by bot id=8441640915
+2026-03-14 00:29:09 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523619 is handled. Duration 1422 ms by bot id=8441640915
+2026-03-14 00:29:14 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523620 is handled. Duration 796 ms by bot id=8441640915
+2026-03-14 00:29:19 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523621 is handled. Duration 3233 ms by bot id=8441640915
+2026-03-14 00:29:26 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523622 is handled. Duration 1062 ms by bot id=8441640915
+2026-03-14 00:29:28 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523623 is handled. Duration 750 ms by bot id=8441640915
+2026-03-14 00:29:37 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523624 is handled. Duration 781 ms by bot id=8441640915
+2026-03-14 00:29:54 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523625 is handled. Duration 2719 ms by bot id=8441640915
+2026-03-14 00:30:32 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523626 is handled. Duration 2733 ms by bot id=8441640915
+2026-03-14 00:30:34 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523627 is handled. Duration 671 ms by bot id=8441640915
+2026-03-14 00:30:39 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523628 is handled. Duration 1296 ms by bot id=8441640915
+2026-03-14 00:30:42 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523629 is handled. Duration 1078 ms by bot id=8441640915
+2026-03-14 00:30:55 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523630 is handled. Duration 889 ms by bot id=8441640915
+2026-03-14 00:30:56 | INFO     | handlers.sport:match_confirmed:453 - User 8540519006 confirmed match data: {'user_language': 'ru', 'mode': 'favorite', 'date': '25.03.2026'}
+2026-03-14 00:30:57 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523631 is handled. Duration 766 ms by bot id=8441640915
+2026-03-14 00:30:58 | INFO     | handlers.search:format_chosen:45 - format_chosen вызван с callback_data: format:html_fav
+2026-03-14 00:30:59 | INFO     | handlers.search:format_chosen:129 - Отправка запроса к DeepSeek, тип: favorite, язык: ru
+2026-03-14 00:31:00 | INFO     | httpx._client:_send_single_request:1773 - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-14 00:32:35 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523633 is handled. Duration 2313 ms by bot id=8441640915
+2026-03-14 00:32:52 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523632 is handled. Duration 113500 ms by bot id=8441640915
+2026-03-14 06:56:31 | INFO     | utils.logger:setup_logger:53 - Logging configured successfully.
+2026-03-14 06:56:31 | INFO     | __main__:main:53 - Starting bot...
+2026-03-14 06:56:31 | INFO     | __main__:on_startup:37 - Database tables created (if not exist).
+2026-03-14 06:56:31 | INFO     | utils.cache:initialize:41 - Cache: Redis connected successfully.
+2026-03-14 06:56:31 | INFO     | __main__:on_startup:40 - Cache initialized.
+2026-03-14 06:56:31 | INFO     | aiogram.dispatcher.dispatcher:start_polling:527 - Start polling
+2026-03-14 06:56:33 | INFO     | aiogram.dispatcher.dispatcher:_polling:341 - Run polling for bot @StatKing_bot id=8441640915 - 'StatKing_bot'
+2026-03-14 06:56:35 | INFO     | handlers.start:_register_or_login_user:70 - New user registered: 1720829243 (@Starovoitov_DS), language: ru
+2026-03-14 06:56:37 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523634 is handled. Duration 2781 ms by bot id=8441640915
+2026-03-14 06:56:49 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523635 is handled. Duration 2093 ms by bot id=8441640915
+2026-03-14 06:57:35 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523636 is handled. Duration 5046 ms by bot id=8441640915
+2026-03-14 06:57:39 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523637 is handled. Duration 2687 ms by bot id=8441640915
+2026-03-14 06:57:44 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523638 is handled. Duration 2625 ms by bot id=8441640915
+2026-03-14 06:58:18 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523639 is handled. Duration 6125 ms by bot id=8441640915
+2026-03-14 06:58:26 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523640 is handled. Duration 1656 ms by bot id=8441640915
+2026-03-14 06:58:34 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523641 is handled. Duration 858 ms by bot id=8441640915
+2026-03-14 06:58:49 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523642 is handled. Duration 2827 ms by bot id=8441640915
+2026-03-14 06:59:07 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523643 is handled. Duration 6532 ms by bot id=8441640915
+2026-03-14 06:59:13 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523644 is handled. Duration 4000 ms by bot id=8441640915
+2026-03-14 06:59:19 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523645 is handled. Duration 1030 ms by bot id=8441640915
+2026-03-14 06:59:27 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523646 is handled. Duration 1125 ms by bot id=8441640915
+2026-03-14 06:59:37 | INFO     | handlers.sport:match_confirmed:453 - User 1720829243 confirmed match data: {'user_language': 'ru', 'mode': 'standard', 'team1': 'Сибао', 'team2': 'Атлетико Пантоха', 'league': 'Доминиканская республика', 'score1': None, 'score2': None, 'possession1': None, 'possession2': None, 'half': 1, 'match_time': 45}
+2026-03-14 06:59:39 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523647 is handled. Duration 2937 ms by bot id=8441640915
+2026-03-14 06:59:44 | INFO     | handlers.search:format_chosen:45 - format_chosen вызван с callback_data: format:html_std
+2026-03-14 06:59:46 | INFO     | handlers.search:format_chosen:129 - Отправка запроса к DeepSeek, тип: standard, язык: ru
+2026-03-14 06:59:48 | INFO     | httpx._client:_send_single_request:1773 - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-14 07:01:03 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523648 is handled. Duration 78827 ms by bot id=8441640915
+2026-03-14 07:08:02 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523649 is handled. Duration 13172 ms by bot id=8441640915
+2026-03-14 07:08:12 | ERROR    | middlewares.db:__call__:32 - Database error in middleware: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+
+  File "C:\Users\Семья\Desktop\SportAnalyticsBot\main.py", line 86, in <module>
+    asyncio.run(main())
+    │       │   └ <function main at 0x0000019260D484C0>
+    │       └ <function run at 0x000001925996A9E0>
+    └ <module 'asyncio' from 'C:\\Users\\Семья\\AppData\\Local\\Programs\\Python\\Python310\\lib\\asyncio\\__init__.py'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object main at 0x00000192616CF6F0>
+           │    └ <function BaseEventLoop.run_until_complete at 0x000001925BAB7910>
+           └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 628, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x000001925BB775B0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 316, in run_forever
+    super().run_forever()
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 595, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001925BAB93F0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1881, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001925BA1CD30>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+                     │    │           │    │         └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,)}
+                     │    │           │    └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                     │    │           └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+                     │    └ <function Dispatcher.feed_update at 0x000001925FDEA290>
+                     └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+                     │    │      └ <function TelegramEventObserver.wrap_outer_middleware at 0x000001925FDE8F70>
+                     │    └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x00000192618D9450>
+                     └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<aiogram.dispatcher.middlewares.user_context.UserContextMiddleware object at 0x00000192618D9630>, functools...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 49, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<aiogram.fsm.middleware.FSMContextMiddleware object at 0x00000192618D9660>, <function TelegramEventObserver...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ <function TelegramEventObserver.trigger at 0x0000019261344B80>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │             └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<middlewares.db.DBSessionMiddleware object at 0x00000192618D96F0>, functools.partial(<middlewares.maintenan...
+
+> File "C:\Users\Семья\Desktop\SportAnalyticsBot\middlewares\db.py", line 30, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<middlewares.maintenance.MaintenanceMiddleware object at 0x00000192618D97B0>, <function CallableObject.call...
+
+  File "C:\Users\Семья\Desktop\SportAnalyticsBot\middlewares\maintenance.py", line 29, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ <function CallableObject.call at 0x0000019261344AF0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+                 └ functools.partial(<bound method Dispatcher._listen_update of <Dispatcher '0x19261897940'>>, Update(update_id=173523650, messa...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+                 │    │                           │                  │        └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │    │                           │                  └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 │    │                           └ 'callback_query'
+                 │    └ <function Router.propagate_event at 0x000001925FDE9900>
+                 └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │        │                     │               └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x0000019261344A60>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x000001925FDE8F70>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x00000192618D80A0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 137, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x000001925FDE9990>
+                 └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 170, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+                     │      │                           │                  │        └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                     │      │                           │                  └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                     │      │                           └ 'callback_query'
+                     │      └ <function Router.propagate_event at 0x000001925FDE9900>
+                     └ <Router '0x1926182f070'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │        │                     │               └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x0000019262FB95A0>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x000001925FDE8F70>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x000001926182E7A0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 137, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x000001925FDE9990>
+                 └ <Router '0x1926182f070'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 162, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+                     │        │       │        └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                     │        │       └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                     │        └ <function TelegramEventObserver.trigger at 0x000001925FDE9090>
+                     └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x000001926182E7A0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │             └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 └ <function CallableObject.call at 0x0000019262FB9B40>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+                 └ functools.partial(<function show_buy_requests_menu at 0x000001926185F760>, CallbackQuery(id='7390905323339976543', from_user=...
+
+  File "C:\Users\Семья\Desktop\SportAnalyticsBot\handlers\purchase.py", line 57, in show_buy_requests_menu
+    await callback.answer()
+          │        └ <function CallbackQuery.answer at 0x000001925C5FDF30>
+          └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+                 │   └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+                 └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+                 │    │       │     │               └ None
+                 │    │       │     └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+                 │    │       └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+                 │    └ <aiogram.client.session.aiohttp.AiohttpSession object at 0x00000192618977C0>
+                 └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+           │    │                   │          │    └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+           │    │                   │          └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+           │    │                   └ functools.partial(<bound method AiohttpSession.make_request of <aiogram.client.session.aiohttp.AiohttpSession object at 0x000...
+           │    └ ~TelegramType
+           └ <function cast at 0x000001925BA83010>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\aiohttp.py", line 189, in make_request
+    response = self.check_response(
+               │    └ <function BaseSession.check_response at 0x000001925FD59CF0>
+               └ <aiogram.client.session.aiohttp.AiohttpSession object at 0x00000192618977C0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+          │                         │               └ 'Bad Request: query is too old and response timeout expired or query ID is invalid'
+          │                         └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+          └ <class 'aiogram.exceptions.TelegramBadRequest'>
+
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-03-14 07:08:13 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523650 is not handled. Duration 13016 ms by bot id=8441640915
+2026-03-14 07:08:13 | ERROR    | aiogram.dispatcher.dispatcher:_process_update:315 - Cause exception while process update id=173523650 by bot id=8441640915
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+
+  File "C:\Users\Семья\Desktop\SportAnalyticsBot\main.py", line 86, in <module>
+    asyncio.run(main())
+    │       │   └ <function main at 0x0000019260D484C0>
+    │       └ <function run at 0x000001925996A9E0>
+    └ <module 'asyncio' from 'C:\\Users\\Семья\\AppData\\Local\\Programs\\Python\\Python310\\lib\\asyncio\\__init__.py'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object main at 0x00000192616CF6F0>
+           │    └ <function BaseEventLoop.run_until_complete at 0x000001925BAB7910>
+           └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 628, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x000001925BB775B0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 316, in run_forever
+    super().run_forever()
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 595, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001925BAB93F0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1881, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001925BA1CD30>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=None>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=None>)>
+
+> File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+                     │    │           │    │         └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,)}
+                     │    │           │    └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                     │    │           └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+                     │    └ <function Dispatcher.feed_update at 0x000001925FDEA290>
+                     └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+                     │    │      └ <function TelegramEventObserver.wrap_outer_middleware at 0x000001925FDE8F70>
+                     │    └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x00000192618D9450>
+                     └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 25, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<aiogram.dispatcher.middlewares.user_context.UserContextMiddleware object at 0x00000192618D9630>, functools...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 49, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<aiogram.fsm.middleware.FSMContextMiddleware object at 0x00000192618D9660>, <function TelegramEventObserver...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\fsm\middleware.py", line 42, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ <function TelegramEventObserver.trigger at 0x0000019261344B80>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │             └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<middlewares.db.DBSessionMiddleware object at 0x00000192618D96F0>, functools.partial(<middlewares.maintenan...
+
+  File "C:\Users\Семья\Desktop\SportAnalyticsBot\middlewares\db.py", line 30, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ functools.partial(<middlewares.maintenance.MaintenanceMiddleware object at 0x00000192618D97B0>, <function CallableObject.call...
+
+  File "C:\Users\Семья\Desktop\SportAnalyticsBot\middlewares\maintenance.py", line 29, in __call__
+    return await handler(event, data)
+                 │       │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │       └ Update(update_id=173523650, message=None, edited_message=None, channel_post=None, edited_channel_post=None, business_connecti...
+                 └ <function CallableObject.call at 0x0000019261344AF0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+                 └ functools.partial(<bound method Dispatcher._listen_update of <Dispatcher '0x19261897940'>>, Update(update_id=173523650, messa...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+                 │    │                           │                  │        └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │    │                           │                  └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 │    │                           └ 'callback_query'
+                 │    └ <function Router.propagate_event at 0x000001925FDE9900>
+                 └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │        │                     │               └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x0000019261344A60>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x000001925FDE8F70>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x00000192618D80A0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 137, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x000001925FDE9990>
+                 └ <Dispatcher '0x19261897940'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 170, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+                     │      │                           │                  │        └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                     │      │                           │                  └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                     │      │                           └ 'callback_query'
+                     │      └ <function Router.propagate_event at 0x000001925FDE9900>
+                     └ <Router '0x1926182f070'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 142, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+                 │        │                     │               │           └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │        │                     │               └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 │        │                     └ <function Router.propagate_event.<locals>._wrapped at 0x0000019262FB95A0>
+                 │        └ <function TelegramEventObserver.wrap_outer_middleware at 0x000001925FDE8F70>
+                 └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x000001926182E7A0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 137, in _wrapped
+    return await self._propagate_event(
+                 │    └ <function Router._propagate_event at 0x000001925FDE9990>
+                 └ <Router '0x1926182f070'>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\router.py", line 162, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+                     │        │       │        └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                     │        │       └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                     │        └ <function TelegramEventObserver.trigger at 0x000001925FDE9090>
+                     └ <aiogram.dispatcher.event.telegram.TelegramEventObserver object at 0x000001926182E7A0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+                 │             │      └ {'dispatcher': <Dispatcher '0x19261897940'>, 'bots': (<aiogram.client.bot.Bot object at 0x0000019261897760>,), 'bot': <aiogra...
+                 │             └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+                 └ <function CallableObject.call at 0x0000019262FB9B40>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\dispatcher\event\handler.py", line 43, in call
+    return await wrapped()
+                 └ functools.partial(<function show_buy_requests_menu at 0x000001926185F760>, CallbackQuery(id='7390905323339976543', from_user=...
+
+  File "C:\Users\Семья\Desktop\SportAnalyticsBot\handlers\purchase.py", line 57, in show_buy_requests_menu
+    await callback.answer()
+          │        └ <function CallbackQuery.answer at 0x000001925C5FDF30>
+          └ CallbackQuery(id='7390905323339976543', from_user=User(id=1720829243, is_bot=False, first_name='Dmitrii', last_name='STAROVOY...
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\methods\base.py", line 84, in emit
+    return await bot(self)
+                 │   └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+                 └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\bot.py", line 485, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+                 │    │       │     │               └ None
+                 │    │       │     └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+                 │    │       └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+                 │    └ <aiogram.client.session.aiohttp.AiohttpSession object at 0x00000192618977C0>
+                 └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 254, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+           │    │                   │          │    └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+           │    │                   │          └ <aiogram.client.bot.Bot object at 0x0000019261897760>
+           │    │                   └ functools.partial(<bound method AiohttpSession.make_request of <aiogram.client.session.aiohttp.AiohttpSession object at 0x000...
+           │    └ ~TelegramType
+           └ <function cast at 0x000001925BA83010>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\aiohttp.py", line 189, in make_request
+    response = self.check_response(
+               │    └ <function BaseSession.check_response at 0x000001925FD59CF0>
+               └ <aiogram.client.session.aiohttp.AiohttpSession object at 0x00000192618977C0>
+
+  File "C:\Users\Семья\AppData\Local\Programs\Python\Python310\lib\site-packages\aiogram\client\session\base.py", line 120, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+          │                         │               └ 'Bad Request: query is too old and response timeout expired or query ID is invalid'
+          │                         └ AnswerCallbackQuery(callback_query_id='7390905323339976543', text=None, show_alert=None, url=None, cache_time=None)
+          └ <class 'aiogram.exceptions.TelegramBadRequest'>
+
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-03-14 07:08:16 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523651 is handled. Duration 2437 ms by bot id=8441640915
+2026-03-14 07:10:07 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523653 is handled. Duration 2327 ms by bot id=8441640915
+2026-03-14 07:10:08 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523652 is handled. Duration 7391 ms by bot id=8441640915
+2026-03-14 07:10:23 | INFO     | aiogram.dispatcher.dispatcher:feed_update:172 - Update id=173523654 is handled. Duration 7859 ms by bot id=8441640915
+2026-03-14 19:21:37 | ERROR    | aiogram.dispatcher.dispatcher:_listen_updates:219 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-14 19:21:37 | WARNING  | aiogram.dispatcher.dispatcher:_listen_updates:221 - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8441640915)
+2026-03-14 19:21:38 | ERROR    | aiogram.dispatcher.dispatcher:_listen_updates:219 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-14 19:21:38 | WARNING  | aiogram.dispatcher.dispatcher:_listen_updates:221 - Sleep for 1.242899 seconds and try again... (tryings = 1, bot id = 8441640915)
+2026-03-14 19:21:39 | ERROR    | aiogram.dispatcher.dispatcher:_listen_updates:219 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-14 19:21:39 | WARNING  | aiogram.dispatcher.dispatcher:_listen_updates:221 - Sleep for 1.623489 seconds and try again... (tryings = 2, bot id = 8441640915)
+2026-03-14 19:21:41 | ERROR    | aiogram.dispatcher.dispatcher:_listen_updates:219 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-14 19:21:41 | WARNING  | aiogram.dispatcher.dispatcher:_listen_updates:221 - Sleep for 2.032628 seconds and try again... (tryings = 3, bot id = 8441640915)
+2026-03-14 19:21:43 | ERROR    | aiogram.dispatcher.dispatcher:_listen_updates:219 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-14 19:21:43 | WARNING  | aiogram.dispatcher.dispatcher:_listen_updates:221 - Sleep for 2.662036 seconds and try again... (tryings = 4, bot id = 8441640915)
+2026-03-14 19:21:46 | ERROR    | aiogram.dispatcher.dispatcher:_listen_updates:219 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-14 19:21:46 | WARNING  | aiogram.dispatcher.dispatcher:_listen_updates:221 - Sleep for 3.267494 seconds and try again... (tryings = 5, bot id = 8441640915)
+2026-03-14 19:21:49 | ERROR    | aiogram.dispatcher.dispatcher:_listen_updates:219 - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [getaddrinfo failed]
+2026-03-14 19:21:49 | WARNING  | aiogram.dispatcher.dispatcher:_listen_updates:221 - Sleep for 4.205599 seconds and try again... (tryings = 6, bot id = 8441640915)

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пользователи</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container { max-width: 1200px; margin: 0 auto; }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { font-size: 1.8rem; }
+        header .user { font-size: 1rem; opacity: 0.9; }
+        nav {
+            background: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #3498db;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav a:hover { background: #ecf0f1; }
+        table {
+            width: 100%;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        th {
+            background: #34495e;
+            color: white;
+        }
+        tr:hover { background: #f8f9fa; }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        .badge.free { background: #bdc3c7; color: #2c3e50; }
+        .badge.standard { background: #3498db; color: white; }
+        .badge.gold { background: #f1c40f; color: #2c3e50; }
+        .badge.premium { background: #9b59b6; color: white; }
+        .badge.blocked { background: #e74c3c; color: white; }
+        .btn.small {
+            display: inline-block;
+            padding: 4px 8px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        .btn.small:hover { background: #2980b9; }
+        .pagination {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .pagination a {
+            padding: 8px 12px;
+            background: white;
+            border: 1px solid #ddd;
+            text-decoration: none;
+            color: #3498db;
+            border-radius: 4px;
+        }
+        .pagination a.active {
+            background: #3498db;
+            color: white;
+            border-color: #3498db;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👥 Пользователи</h1>
+            <div class="user">👤 {{ username }}</div>
+        </header>
+        <nav>
+            <a href="/">Главная</a>
+            <a href="/users">Пользователи</a>
+            <a href="/logs">Логи</a>
+            <a href="/maintenance">Техобслуживание</a>
+        </nav>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Telegram ID</th>
+                <th>Username</th>
+                <th>Имя</th>
+                <th>Подписка</th>
+                <th>Статус</th>
+                <th>Запросов</th>
+                <th>Действия</th>
+            </tr>
+            {% for user in users %}
+            <tr>
+                <td>{{ user.id }}</td>
+                <td>{{ user.telegram_id }}</td>
+                <td>@{{ user.username or '—' }}</td>
+                <td>{{ user.full_name or '—' }}</td>
+                <td><span class="badge {{ user.subscription.value }}">{{ user.subscription.value }}</span></td>
+                <td>{% if user.is_blocked %}<span class="badge blocked">заблокирован</span>{% else %}активен{% endif %}</td>
+                <td>{{ user.requests_used }}</td>
+                <td><a href="/user/{{ user.telegram_id }}" class="btn small">Подробнее</a></td>
+            </tr>
+            {% endfor %}
+        </table>
+        <div class="pagination">
+            {% if page > 1 %}
+                <a href="/users?page={{ page-1 }}&per_page={{ per_page }}">← Назад</a>
+            {% endif %}
+            {% for p in range(1, total_pages+1) %}
+                {% if p == page %}
+                    <a class="active" href="#">{{ p }}</a>
+                {% else %}
+                    <a href="/users?page={{ p }}&per_page={{ per_page }}">{{ p }}</a>
+                {% endif %}
+            {% endfor %}
+            {% if page < total_pages %}
+                <a href="/users?page={{ page+1 }}&per_page={{ per_page }}">Вперёд →</a>
+            {% endif %}
+        </div>
+    </div>
+</body>
+</html>

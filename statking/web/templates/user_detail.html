@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пользователь {{ user.telegram_id }}</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container { max-width: 1000px; margin: 0 auto; }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { font-size: 1.8rem; }
+        header .user { font-size: 1rem; opacity: 0.9; }
+        nav {
+            background: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #3498db;
+            font-weight: 500;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav a:hover { background: #ecf0f1; }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .info-row {
+            display: flex;
+            margin-bottom: 10px;
+        }
+        .info-label {
+            width: 200px;
+            font-weight: 600;
+            color: #7f8c8d;
+        }
+        .info-value {
+            flex: 1;
+        }
+        .badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        .badge.free { background: #bdc3c7; color: #2c3e50; }
+        .badge.premium { background: #9b59b6; color: white; }
+        .btn {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-size: 0.9rem;
+            margin-right: 10px;
+        }
+        .btn.danger { background: #e74c3c; }
+        .btn.danger:hover { background: #c0392b; }
+        .btn.success { background: #2ecc71; }
+        .btn.success:hover { background: #27ae60; }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        select, input {
+            padding: 8px;
+            width: 100%;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        table {
+            width: 100%;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        th {
+            background: #34495e;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👤 Карточка пользователя</h1>
+            <div class="user">👤 {{ username }}</div>
+        </header>
+        <nav>
+            <a href="/">Главная</a>
+            <a href="/users">Пользователи</a>
+            <a href="/logs">Логи</a>
+            <a href="/maintenance">Техобслуживание</a>
+            <a href="/finance">Финансы</a>
+            <a href="/settings">Настройки</a>
+        </nav>
+        <div class="card">
+            <div class="info-row"><span class="info-label">Telegram ID:</span><span class="info-value">{{ user.telegram_id }}</span></div>
+            <div class="info-row"><span class="info-label">Username:</span><span class="info-value">@{{ user.username or '—' }}</span></div>
+            <div class="info-row"><span class="info-label">Полное имя:</span><span class="info-value">{{ user.full_name or '—' }}</span></div>
+            <div class="info-row"><span class="info-label">Язык:</span><span class="info-value">{{ user.language }}</span></div>
+            <div class="info-row"><span class="info-label">Роль:</span><span class="info-value">{{ user.role.value }}</span></div>
+            <div class="info-row"><span class="info-label">Подписка:</span><span class="info-value"><span class="badge {{ user.subscription.value }}">{{ user.subscription.value }}</span></span></div>
+            <div class="info-row"><span class="info-label">Срок до:</span><span class="info-value">{{ user.subscription_expiry.strftime('%d.%m.%Y %H:%M') if user.subscription_expiry else 'бессрочно' }}</span></div>
+            <div class="info-row"><span class="info-label">Заблокирован:</span><span class="info-value">{{ 'да' if user.is_blocked else 'нет' }}</span></div>
+            <div class="info-row"><span class="info-label">Блокировка до:</span><span class="info-value">{{ user.blocked_until.strftime('%d.%m.%Y %H:%M') if user.blocked_until else '—' }}</span></div>
+            <div class="info-row"><span class="info-label">Запросов использовано:</span><span class="info-value">{{ user.requests_used }}</span></div>
+            <div class="info-row"><span class="info-label">Бонусных запросов:</span><span class="info-value">{{ user.bonus_requests }}</span></div>
+            <div class="info-row"><span class="info-label">Доступно запросов:</span><span class="info-value">{{ available_requests }}</span></div>
+            <div class="info-row"><span class="info-label">Реферальный код:</span><span class="info-value">{{ user.referral_code }}</span></div>
+            <div class="info-row"><span class="info-label">Приглашён пользователем:</span><span class="info-value">{{ user.referred_by or '—' }}</span></div>
+            <div class="info-row"><span class="info-label">Дата регистрации:</span><span class="info-value">{{ user.registered_at.strftime('%d.%m.%Y %H:%M') }}</span></div>
+            <div class="info-row"><span class="info-label">Последняя активность:</span><span class="info-value">{{ user.last_activity.strftime('%d.%m.%Y %H:%M') if user.last_activity else '—' }}</span></div>
+        </div>
+
+        <div class="card">
+            <h2>Управление</h2>
+            <form action="/user/{{ user.telegram_id }}/block" method="post" style="display: inline;">
+                <button type="submit" class="btn danger">🔨 Заблокировать</button>
+            </form>
+            <form action="/user/{{ user.telegram_id }}/unblock" method="post" style="display: inline;">
+                <button type="submit" class="btn success">✅ Разблокировать</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Изменить подписку</h2>
+            <form action="/user/{{ user.telegram_id }}/subscription" method="post">
+                <div class="form-group">
+                    <label>Тип подписки:</label>
+                    <select name="sub_type">
+                        <option value="free" {% if user.subscription.value == 'free' %}selected{% endif %}>Free (5 запросов)</option>
+                        <option value="premium" {% if user.subscription.value == 'premium' %}selected{% endif %}>Premium (50 запросов + поиск фаворитов)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Срок (дней):</label>
+                    <input type="number" name="days" value="30" min="0">
+                </div>
+                <button type="submit" class="btn">Применить</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Управление количеством запросов</h2>
+            <form action="/user/{{ user.telegram_id }}/update_requests" method="post">
+                <div class="form-group">
+                    <label>Использовано запросов:</label>
+                    <input type="number" name="requests_used" value="{{ user.requests_used }}" min="0">
+                </div>
+                <div class="form-group">
+                    <label>Бонусных запросов:</label>
+                    <input type="number" name="bonus_requests" value="{{ user.bonus_requests }}" min="0">
+                </div>
+                <button type="submit" class="btn">Обновить</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Последние запросы</h2>
+            <table>
+                <tr><th>Дата</th><th>Тип</th><th>Команды</th><th>Счёт</th><th>Владение</th></tr>
+                {% for req in requests %}
+                <tr>
+                    <td>{{ req.created_at.strftime('%d.%m.%Y %H:%M') }}</td>
+                    <td>{{ 'Фавориты' if req.request_type == 'favorite' else 'Стандартный' }}</td>
+                    <td>{{ req.team1 or '?' }} - {{ req.team2 or '?' }}</td>
+                    <td>{{ req.score1 or '?' }}:{{ req.score2 or '?' }}</td>
+                    <td>{{ req.possession1 or '?' }}% / {{ req.possession2 or '?' }}%</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+    </div>
+</body>
+</html>
